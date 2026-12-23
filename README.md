@@ -39,8 +39,9 @@ An obsidian-dark **Jetpack Compose** Android developer console for running local
 
 The APK uses `minSdk = 24` with no ABI splits, so a single universal build works on **Realme 7i (Android 10/11)** and virtually any **Android 7.0+** device.
 
+- Prebuilt APK in repo: `releases/OpenCode-Studio-universal.apk` (install directly on your phone after enabling "Install unknown apps").
+- Build from source:
+
 ```bash
 ./gradlew :app:assembleDebug
 ```
-
-Once pushed to GitHub, the included workflow (`.github/workflows/build-apk.yml`) automatically builds and uploads `OpenCode-Studio-universal.apk` to both **GitHub Releases (`latest`)** and **Actions Artifacts**.

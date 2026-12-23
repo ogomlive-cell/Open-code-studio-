@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">OpenCode Studio</string>
+    <string name="studio_subtitle">Pocket Agent Console</string>
+    <string name="tab_workspace">Console</string>
+    <string name="tab_skills">Skills</string>
+    <string name="tab_store">Store</string>
+    <string name="motion_high">120Hz</string>
+    <string name="motion_saver">Saver</string>
+    <string name="cd_motion_toggle">Toggle high motion or battery saver animations</string>
+    <string name="cd_settings">Open endpoint and shell settings</string>
+    <string name="cd_send_command">Send prompt or shell command</string>
+    <string name="cd_stop_execution">Stop active execution</string>
+    <string name="cd_clear_console">Clear console output</string>
+    <string name="cd_copy_code">Copy code block</string>
+    <string name="cd_export_output">Export console session</string>
+    <string name="cd_add_skill">Add custom skill</string>
+    <string name="cd_delete_skill">Delete skill</string>
+    <string name="cd_view_skill">Inspect skill contents</string>
+    <string name="cd_search_github">Search GitHub skills</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_close_sheet">Close sheet</string>
+    <string name="cd_import_file">Pick local skill file</string>
+    <string name="cd_hero_banner">Dark obsidian circuit banner</string>
+    <string name="cd_empty_skills">Modular skill chips illustration</string>
+    <string name="prompt_placeholder">Ask agent or run shell command…</string>
+    <string name="search_placeholder">Search GitHub skills &amp; SKILL.md repos…</string>
+    <string name="empty_skills_title">No Skills Installed</string>
+    <string name="empty_skills_body">Create a custom instruction module, import a local .md/.json/.yaml file, or install directly from the GitHub Store.</string>
+    <string name="empty_store_title">No Matching Repositories</string>
+    <string name="empty_store_body">Try another keyword or switch category filters to discover OpenCode skills on GitHub.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

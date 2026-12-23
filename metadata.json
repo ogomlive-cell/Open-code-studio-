@@ -1,0 +1,6 @@
+{
+  "name": "OpenCode Studio",
+  "description": "Mobile developer console for running local OpenCode CLI and agent workflows with an offline skills manager and in-app GitHub skills marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

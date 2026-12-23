@@ -35,8 +35,12 @@ An obsidian-dark **Jetpack Compose** Android developer console for running local
 - **Persistence:** Local filesystem (`opencode_skills/`) + Jetpack DataStore Preferences
 - **Concurrency:** Kotlin Coroutines & `StateFlow`
 
-## Build
+## Build & Universal APK
+
+The APK uses `minSdk = 24` with no ABI splits, so a single universal build works on **Realme 7i (Android 10/11)** and virtually any **Android 7.0+** device.
 
 ```bash
 ./gradlew :app:assembleDebug
 ```
+
+Once pushed to GitHub, the included workflow (`.github/workflows/build-apk.yml`) automatically builds and uploads `OpenCode-Studio-universal.apk` to both **GitHub Releases (`latest`)** and **Actions Artifacts**.
